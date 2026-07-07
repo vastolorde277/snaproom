@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | SnapRoom</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>📸 SnapRoom</h1>
+
+<p id="welcome">Loading...</p>
+
+<button class="btn" onclick="window.location.href='create-room.html'">
+📸 Create Room
+</button>
+
+<button
+class="btn"
+onclick="window.location.href='join-room.html'">
+
+🔑 Join Room
+
+</button>
+
+<h2 style="margin-top:25px;">My Rooms</h2>
+
+<div id="roomsContainer">
+
+<p>No rooms yet.</p>
+
+</div>
+
+<button
+class="btn"
+style="background:#dc2626;margin-top:20px;"
+id="logout">
+
+<button
+class="btn"
+onclick="window.location.href='profile.html'">
+
+👤 My Profile
+
+</button>
+
+Logout
+
+</button>
+
+</div>
+
+<script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

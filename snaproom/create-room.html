@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Room | SnapRoom</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>📸 SnapRoom</h1>
+
+<p>Create a New Memory Room</p>
+
+<form id="createRoomForm">
+
+<input
+type="text"
+id="roomName"
+placeholder="Room Name"
+required>
+
+<select id="category">
+
+<option>Vacation 🏝</option>
+
+<option>Birthday 🎂</option>
+
+<option>Family 👨‍👩‍👧</option>
+
+<option>Graduation 🎓</option>
+
+<option>Sports ⚽</option>
+
+<option>Wedding 💍</option>
+
+<option>Party 🎉</option>
+
+<option>Other 📦</option>
+
+</select>
+
+<div class="passwordBox">
+
+<input
+type="password"
+id="roomPassword"
+placeholder="Create Room Password"
+required>
+
+<button
+type="button"
+id="toggleCreatePassword">
+
+👁
+
+</button>
+
+</div>
+
+<small>
+Minimum 8 characters. Your friends will need this password to join a private room.
+</small>
+
+<textarea
+id="description"
+placeholder="Describe this room..."
+rows="4"></textarea>
+
+<label>
+
+Room Privacy
+
+</label>
+
+<select id="privacy">
+
+<option>Private 🔒</option>
+
+<option>Public 🌍</option>
+
+<option>Invite Only ✉️</option>
+
+</select>
+
+<input
+type="file"
+id="coverImage"
+accept="image/*">
+
+<button class="btn">
+
+Create Room
+
+</button>
+
+</form>
+
+</div>
+
+<script type="module" src="js/create-room.js"></script>
+
+</body>
+</html>
